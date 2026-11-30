@@ -70,7 +70,7 @@ const artistPick = {
   postedBy: "Shreya Nakum",
   postedByAvatar: "shreya-standing.png",
   title: "An LLM-based Technique for Detection of Code Clones Across Open Source Microservice Repository Forks",
-  type: "NSF IRES Research",
+  type: "NSF IRES REU",
   githubUrl: "/research/code-clone"
 };
 
@@ -108,7 +108,7 @@ const albums = [
     title:"An LLM-based Technique for Detection of Code Clones Across Open Source Microservice Repository Forks",
     cover: "db.png",
     year:"2025",
-    type:"NSF IRES: University of Oulu",
+    type:"NSF IRES REU: University of Oulu",
     latest: true,
     githubUrl: "/research/code-clone"
     },
@@ -189,7 +189,8 @@ const news = [
   {
     date: "2026-10-19",
     title: "Accepted to AAS GN&C 2026: Dissimilar Altimeter Work",
-    description: "I will be presenting and publishing my work at AAS GN&C #49 in Breckenridge, CO.",
+    description: "I will be presenting and publishing my work at AAS GN&C #49 in Breckenridge, CO in the Entry & Descent Session.",
+    url: "https://sn82978.github.io/LASER_ALTIMETER_PAPER.pdf",
     tag: "Conference"
   },
   {
@@ -609,7 +610,7 @@ function HomePage() {
           {/* About blurb: 75% width originally, but when I shrink it down the font size needs to shrink, too, not just the picture */} 
           <div style={{ flex: "1 1 70%", marginLeft: 32 }}>
             <div style={{ color: "#e1e1e1", fontSize: "clamp(14px, 1.4vw + 6px, 20px)", lineHeight: 1.7, marginBottom: 24 }}>
-              <p>Hello, I'm Shreya! I'm an undergraduate at UC Irvine studying Computer Science. I'm part of the Campus Honors Collegium and Computer Science Honors Program. I'm currently a robotics intern at JPL and will graduate in Spring 2027. I'm currently applying for a Ph.D. in Computer Science! I'm interested in vision and robotics, especially in aerospace and biomedical applications. I absolutely love music, hence the Spotify-themed website; however, I now only listen to music via my walkman.</p>
+              <p>Hello, I'm Shreya! I'm an undergraduate at UC Irvine studying Computer Science. I'm part of the Campus Honors Collegium and Computer Science Honors Program. I'm currently a robotics intern at JPL and will graduate in Spring 2027. I'm interested in vision and robotics. I absolutely love music, hence the Spotify-themed website; I am an avid CD and vinyl collector :)</p>
             </div>
             
             {/* Contacts Section */}
@@ -684,7 +685,7 @@ function HomePage() {
       </div>
       <PopularTracks tracks={artist.tracks} />
       <div style={{ padding: "32px" }}>
-        <h2 style={{ color: "#fff", fontSize: 32, fontWeight: 700, marginBottom: 24 }}>Recent Publication</h2>
+        <h2 style={{ color: "#fff", fontSize: 32, fontWeight: 700, marginBottom: 24 }}>Recent Pre-Print</h2>
         <ArtistPick pick={artistPick} />
       </div>
       <div style={{ padding: "32px 32px 0 32px" }}>

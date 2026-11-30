@@ -480,7 +480,7 @@ export default function CodeClonePage({ entry }) {
       {/* title */}
       <div style={{ padding: "24px 32px 0 32px", textAlign: "center" }}>
         <div style={{ fontSize: 13, letterSpacing: 2, color: ACCENT, fontWeight: 700, marginBottom: 8 }}>
-          RESEARCH · NSF IRES · 2025
+          RESEARCH · NSF IRES REU · 2025
         </div>
         <h1 style={{ fontSize: 40, fontWeight: 800, margin: "0 auto", lineHeight: 1.2, maxWidth: 900 }}>
           Detecting Code Clones Across Microservice Forks with LLMs
@@ -535,8 +535,8 @@ export default function CodeClonePage({ entry }) {
           <p style={{ color: "#b3b3b3", fontSize: 17, lineHeight: 1.8, marginTop: 0 }}>
             When an open-source microservice project gets forked, it is hard to tell how much of the original code
             survives and how much has been rewritten. Traditional clone detectors catch exact and near-exact copies, but
-            miss code that was refactored to do the same thing in a different way (Type-4 clones). This project, part of
-            an NSF IRES collaboration, uses LLMs and retrieval-augmented generation to compare code by meaning rather
+            miss code that was refactored to do the same thing in a different way (Type-4 clones). This project, the
+            NSF IRES REU between University of Arizona and University of Oulu, uses LLMs and retrieval-augmented generation to compare code by meaning rather
             than by text.
           </p>
           <p style={{ color: "#b3b3b3", fontSize: 17, lineHeight: 1.8 }}>
